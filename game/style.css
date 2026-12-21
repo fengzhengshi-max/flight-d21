@@ -1,0 +1,23 @@
+/* EMBERWING shell: the canvas is the whole game; CSS only frames it. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #10182b;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+#sky {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  cursor: crosshair;
+}
+#vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 62%, rgba(8, 10, 24, 0.38) 100%);
+}
